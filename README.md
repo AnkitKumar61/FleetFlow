@@ -91,19 +91,6 @@ These screenshots were captured from the rebuilt Docker application during the 2
 
 ![FleetFlow customer delivery detail at a mobile viewport](./docs/screenshots/customer-delivery-mobile.png)
 
-## Verified acceptance status
-
-The 2026-08-12 acceptance pass exercised login/logout, registration validation, role-specific dashboards, delivery search/filter/empty/loading states, customer request and cancellation, Admin assignment availability, the complete driver lifecycle and OTP proof, and Admin resource/account forms in a real Chromium browser at desktop and mobile viewports.
-
-- Server tests: 22 passed across 5 files
-- Client tests: 2 passed across 2 files
-- ESLint: passed with zero warnings
-- Vite production build: passed; 2,269 modules transformed
-- `npm audit`: 0 vulnerabilities
-- Docker: client, server, MongoDB and Redis healthy; worker running (no Compose healthcheck is defined)
-
-See [the acceptance report](./docs/ACCEPTANCE.md) for the exact commands, browser coverage and limitations.
-
 ## Production notes
 
 Use a managed MongoDB replica set and Redis, serve the client from a CDN, terminate TLS, and configure the ImageKit variables for private proof storage. See the deployment guide for topology, readiness and rollback details.
